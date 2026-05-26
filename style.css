@@ -1,0 +1,81 @@
+.body{
+    margin:0;
+    padding:0;
+    
+}
+.l1{
+    color:rgb(255, 179, 0);
+    
+}
+.l2{
+    color:green;
+}
+.navbar-brand h4{
+    font-size: 29px;
+    font-weight:900;
+}
+.row1{
+    height:50px;
+    width:300px;
+    margin-left:50px;
+    font-weight:600;
+}
+.row1 h5{
+    font-size:18px;
+    font-weight:900;
+
+
+}
+.row1 p{
+    font-size:18px;
+     font-weight:500;
+
+}
+.search{
+    height: 40px;
+    width:700px;
+
+}
+.search input{
+    border-radius:40px;
+}
+.nav-item{
+    
+    width:80px;
+    margin-left: 10px;
+}
+.nav-items{
+    
+    width:100px;
+    margin-left: 10px;
+}
+
+.nav-items a{
+    border-radius: 40px;
+
+}
+.nav-item a {
+    border-radius: 40px;
+
+}
+.btn{
+ width:100px;
+}
+.card{
+    height:250px;
+    width:170px;
+}
+.card-title{
+    font-size: 10px !important;
+}
+.card-text{
+    font-size: 10px !important;
+}
+
+.card-body h6{
+ font-size: 10px !important;
+}
+.docto{
+    margin-top: 5px;
+}
+
